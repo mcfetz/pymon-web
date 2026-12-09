@@ -19,7 +19,7 @@
   <div class="fixed inset-0 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true">
     <!-- svelte-ignore a11y_click_events_have_key_events a11y_no_static_element_interactions -->
     <div class="absolute inset-0 bg-black/40 backdrop-blur-sm animate-fade-in" onclick={handleBackdrop}></div>
-    <div class="glass relative max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 animate-scale-in" transition:fly|scale>
+    <div class="glass relative max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 animate-scale-in" transition:fly>
       {#if title}
         <div class="flex items-center justify-between mb-4">
           <h2 class="text-lg font-semibold m-0" style="color: var(--text-primary)">{title}</h2>
